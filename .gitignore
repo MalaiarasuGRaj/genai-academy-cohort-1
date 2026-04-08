@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+
+# Google API
+credentials.json
+token.json
+
+# Databases
+*.db
+*.sqlite3
+
+# Logs
+*.log
+backend/err.txt
+backend/last_logs.txt
+backend/last_logs_utf8.txt
+backend/test_import.txt
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
